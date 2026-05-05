@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">CineMatch</string>
+    <string name="title_activity_detail">Szczegóły filmu</string>
+    <string name="title_activity_chat">Czat AI</string>
+    <string name="hint_search_movie">Wyszukaj film</string>
+    <string name="desc_search">Szukaj</string>
+    <string name="poster_description">Plakat filmu</string>
+    <string name="available_on">Dostępne na:</string>
+    <string name="movie_title_sample">Przykładowy tytuł</string>
+    <string name="overview_sample">Tutaj pojawi się opis filmu...</string>
+    <string name="add_to_watchlist">Dodaj do Watchlisty</string>
+    <string name="remove_from_watchlist">Usuń z Watchlisty</string>
+    <string name="desc_watchlist">Otwórz Watchlistę</string>
+    <string name="title_activity_watchlist">Twoja Watchlista</string>
+
+</resources>
