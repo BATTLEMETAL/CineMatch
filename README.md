@@ -80,7 +80,7 @@ CineMatch/
 
 | Category | Technology |
 |----------|------------|
-| Language | Kotlin |
+| Language | Java 17 |
 | Architecture | MVVM + Repository Pattern |
 | UI | ViewBinding + RecyclerView + Material Design |
 | Networking | Retrofit 2 + OkHttp + Gson |
